@@ -1,5 +1,7 @@
 # Changelog
 
+See also: [Antora Supplemental Combined Changelog](https://docs.antora-supplemental.org/home/changelog/).
+
 ## [Unreleased]
 
 ## v3.0.0 - 2026-10-06
